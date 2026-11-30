@@ -1,8 +1,6 @@
 node_modules
 dist
 coverage
-.env
-.env.*
 !.env.example
 *.local
 .DS_Store
@@ -11,3 +9,4 @@ test-results
 *.tsbuildinfo
 supabase/.branches
 supabase/.temp
+config.bat
