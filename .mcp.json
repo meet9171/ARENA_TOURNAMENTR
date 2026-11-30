@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "arena": {
+      "type": "stdio",
+      "command": "npm",
+      "args": [
+        "run",
+        "mcp:start"
+      ]
+    }
+  }
+}

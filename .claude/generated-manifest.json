@@ -1,0 +1,124 @@
+{
+  "generator": "scripts/automation/sync-agents.ts",
+  "canonicalRoot": ".opencode",
+  "generatedFiles": [
+    ".agents/skills/auth-rbac/SKILL.md",
+    ".agents/skills/benchmark-protocol/SKILL.md",
+    ".agents/skills/claude-compat/SKILL.md",
+    ".agents/skills/mcp-tools/SKILL.md",
+    ".agents/skills/opencode-config/SKILL.md",
+    ".agents/skills/react-admin/SKILL.md",
+    ".agents/skills/realtime-events/SKILL.md",
+    ".agents/skills/scorecard-stats/SKILL.md",
+    ".agents/skills/supabase-rls/SKILL.md",
+    ".agents/skills/tournament-domain/SKILL.md",
+    ".agents/skills/tournament-fixtures/SKILL.md",
+    ".agents/skills/unreal-integration/SKILL.md",
+    ".claude/agents/arena-architect.md",
+    ".claude/agents/benchmark-analyst.md",
+    ".claude/agents/docs-writer.md",
+    ".claude/agents/fixture-engineer.md",
+    ".claude/agents/mcp-integration.md",
+    ".claude/agents/security-reviewer.md",
+    ".claude/agents/supabase-dba.md",
+    ".claude/agents/test-runner.md",
+    ".claude/hooks/block-destructive.ps1",
+    ".claude/settings.json",
+    ".claude/skills/auth-rbac/SKILL.md",
+    ".claude/skills/benchmark-protocol/SKILL.md",
+    ".claude/skills/claude-compat/SKILL.md",
+    ".claude/skills/mcp-tools/SKILL.md",
+    ".claude/skills/opencode-config/SKILL.md",
+    ".claude/skills/react-admin/SKILL.md",
+    ".claude/skills/realtime-events/SKILL.md",
+    ".claude/skills/scorecard-stats/SKILL.md",
+    ".claude/skills/supabase-rls/SKILL.md",
+    ".claude/skills/tournament-domain/SKILL.md",
+    ".claude/skills/tournament-fixtures/SKILL.md",
+    ".claude/skills/unreal-integration/SKILL.md",
+    ".mcp.json",
+    "CLAUDE.md"
+  ],
+  "sourceHashes": [
+    {
+      "path": ".opencode/agents/arena-architect.md",
+      "sha256": "2f8437a7cc92a3f19c299693eec2a038bcb08875a91be34ef893d093bf04f3bc"
+    },
+    {
+      "path": ".opencode/agents/benchmark-analyst.md",
+      "sha256": "5e438e5311c6e41cf8b4df2dd0e3e457ebe30888f70c40b78953547429e90399"
+    },
+    {
+      "path": ".opencode/agents/docs-writer.md",
+      "sha256": "08dfc51102c88cc0225a94ba8ddb58a3577101a6409663b1ecaf7726eb755495"
+    },
+    {
+      "path": ".opencode/agents/fixture-engineer.md",
+      "sha256": "b35ebde8ac24b7831db25e1976f4612e20781b01c2b5f377a252e7b88d4a5861"
+    },
+    {
+      "path": ".opencode/agents/mcp-integration.md",
+      "sha256": "b8b088347cdef909c69d266bf48df7fd01cac18933bbbcc2a3119e741f02c71c"
+    },
+    {
+      "path": ".opencode/agents/security-reviewer.md",
+      "sha256": "61b7a246714b18f172c8ea6acbcab1e56cb227179e3f8e1cc3f37758e4d78663"
+    },
+    {
+      "path": ".opencode/agents/supabase-dba.md",
+      "sha256": "2cf8c84451d00dea57492fa3d4508a3d3c0163e3feccf59e4202d54ba478eeec"
+    },
+    {
+      "path": ".opencode/agents/test-runner.md",
+      "sha256": "35d088b5b8103dc948e4cf25595e9190670df7671fda71996588042c445362a0"
+    },
+    {
+      "path": ".opencode/skills/auth-rbac/SKILL.md",
+      "sha256": "0a855cc75eda212544d1b2ed0b3763551467b9a63d5d2aa381ca1315b6a1fd6b"
+    },
+    {
+      "path": ".opencode/skills/benchmark-protocol/SKILL.md",
+      "sha256": "df1858c5e8f5a50c45d251c978e9b75a51e23bed2df3b9039f3d1e62e4cbb865"
+    },
+    {
+      "path": ".opencode/skills/claude-compat/SKILL.md",
+      "sha256": "d5fcb34bc05a56b59aca9fb6ae5d17b04df80fc885dcc77a2b88ae609e160d9d"
+    },
+    {
+      "path": ".opencode/skills/mcp-tools/SKILL.md",
+      "sha256": "e432710f0dd02326d47f8cbf72b55ca7d4fc2d6fac53928a6845c9ad73d36bb0"
+    },
+    {
+      "path": ".opencode/skills/opencode-config/SKILL.md",
+      "sha256": "d6bd46c42284141842bb5a1a545fe239a75099a1f78179789884d2ea4fae0ca3"
+    },
+    {
+      "path": ".opencode/skills/react-admin/SKILL.md",
+      "sha256": "3d422ec4ea35ecb44689c581ccd32dd652219bbcaa8e22073a7f26681273801c"
+    },
+    {
+      "path": ".opencode/skills/realtime-events/SKILL.md",
+      "sha256": "b545270e130c46f23a57ab045a3bb1e45b515d7a2529d5a132393c0ee788cfb4"
+    },
+    {
+      "path": ".opencode/skills/scorecard-stats/SKILL.md",
+      "sha256": "f301844ae1d9a92ef8a3cc0d5b8e2a619da1e032349493e6f6be421ae67b376e"
+    },
+    {
+      "path": ".opencode/skills/supabase-rls/SKILL.md",
+      "sha256": "3bd55e0422050fefba2e86781c6243e51802ab288b22de7a9dc0d6c57615a4f8"
+    },
+    {
+      "path": ".opencode/skills/tournament-domain/SKILL.md",
+      "sha256": "0a7c3d0ebd77fff13bfe44b8292d43c7dd938bbbbe4dcad06b513255f36e9972"
+    },
+    {
+      "path": ".opencode/skills/tournament-fixtures/SKILL.md",
+      "sha256": "385dbdcbfb4e06be53ecedeade6b5ab44a2025eccff91be58f4d0bbc608c3aae"
+    },
+    {
+      "path": ".opencode/skills/unreal-integration/SKILL.md",
+      "sha256": "8dcdb3793aac69c5dbcedc452c1cdb4f464e45e7614becefe2aa19f32f964647"
+    }
+  ]
+}
